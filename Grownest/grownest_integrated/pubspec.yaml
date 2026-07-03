@@ -1,0 +1,73 @@
+name: flutter_app
+description: "GrowNest - Poultry Farm Management"
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP
+  http: ^1.2.1
+
+  # State & DI
+  flutter_riverpod: ^2.5.1
+
+  # Local storage
+  shared_preferences: ^2.2.2
+  sqflite: ^2.3.3+1
+  path: ^1.9.0
+  path_provider: ^2.0.11
+
+  # UI
+  intl: ^0.20.2
+  fl_chart: ^1.2.0
+  cupertino_icons: ^1.0.8
+  flutter_map: ^8.2.2
+  latlong2: ^0.9.0
+
+  # Utils
+  image_picker: ^1.0.4
+  url_launcher: ^6.2.5
+  country_picker: ^2.0.15
+  crypto: ^3.0.3
+  provider: ^6.1.2
+
+  # Maps (optional)
+  geolocator: ^14.0.2
+  geocoding: ^4.0.0
+  google_maps_flutter: ^2.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_native_splash: ^2.4.0
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+      - assets/images/icon.png
+      - assets/images/app_icon.png
+      - assets/images/splash_logo.png
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: assets/images/app_icon.png
+
+flutter_native_splash:
+  color: "#000000"
+  image: assets/images/splash_logo.png
+  android: true
+  ios: false
+  android_12:
+    image: assets/images/splash_logo.png
+    color: "#000000"

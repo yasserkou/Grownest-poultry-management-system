@@ -1,0 +1,2 @@
+// جاهز للمستقبل
+class UpdateVenteUseCase {}
